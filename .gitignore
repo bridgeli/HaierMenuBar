@@ -1,0 +1,16 @@
+# 运行时/隐私数据(切勿提交)
+config.json
+*.log
+.lock
+autostart-backup/
+
+# 依赖与构建产物
+venv/
+build/
+__pycache__/
+*.pyc
+
+# 系统与中间文件
+.DS_Store
+AppIcon.iconset/
+icon_preview.png
